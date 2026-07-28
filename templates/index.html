@@ -1,0 +1,21 @@
+<!Doctype html>
+<html lang="en">
+<head>
+    <meta>charset = "UTF-8">
+    <title>Flask App</title>
+</head>
+
+<body>
+    <h1>Hello World</h1>
+    <ul>
+        {% for item in mylist %}
+
+                <li {% if item == 30 %}style="color: red"{% endif %}>{{ item }}</li>
+            <li>{{  items }}</li>
+        { % endfor % }
+    </ul>
+    <p>{{ myvalue }}</p>
+    <p>{{ myvalue }}</p>
+    <p>{{ mylist }}</p>
+</body>
+</html>
