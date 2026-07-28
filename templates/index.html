@@ -1,11 +1,8 @@
-<!Doctype html>
-<html lang="en">
-<head>
-    <meta>charset = "UTF-8">
-    <title>Flask App</title>
-</head>
+{% extends "base.html" %}
+{% block title %}Index Page{% endblock %}
 
-<body>
+
+{% block content %}
     <h1>Hello World</h1>
     <ul>
         {% for item in mylist %}
@@ -17,5 +14,4 @@
     <p>{{ myvalue }}</p>
     <p>{{ myvalue }}</p>
     <p>{{ mylist }}</p>
-</body>
-</html>
+{% endblock %}
