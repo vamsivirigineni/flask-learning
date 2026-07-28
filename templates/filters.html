@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Other Page{% endblock %}
+
+
+{% block content %}
+    <h1>Filters</h1>
+    <p>{{ some_text|upper }}</p> <!-- |upper is used to convert the charecters or words to uppercase -->
+    <p>{{ some_text|lower }}</p>  <!-- |lower is used to convert the charecters or words to lower case -->
+    <p>{{ some_text|title }}</p>  <!-- |title performs the title function like in python -->
+    <p>{{ some_text|replace('l','e') }}</p>  <!-- |replace() is used to replace a specific letters in the string -->
+    <p>{{ some_text|reverse_string }}</p>  <!-- |reverse_string is used to revesre the charecters of a string but we need to declare. declared in Templates&HTML file -->
+    <p>{{ some_text|repeat }}</p>  <!-- |repeat is used to repeat the complete string number of times but we need to declare. declared in Templates&HTML file -->
+    <p>{{ some_text|repeat(5) }}</p>  <!-- |repeat is used to repeat the complete string 5 number of times but we need to declare. declared in Templates&HTML file -->
+    <p>{{ some_text|alternate_case }}</p>  <!-- |alternate_case is declared in the templtes&html file which wil return the upercase and lowercase of the charecters alternately  but we need to declare. declared in Templates&HTML file -->
+
+{% endblock %}
