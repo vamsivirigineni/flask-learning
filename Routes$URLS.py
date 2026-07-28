@@ -1,12 +1,19 @@
 from doctest import debug
 from wsgiref.util import request_uri
 
-from flask import Flask, request
+from flask import Flask, request, make_response
 app = Flask(__name__)
 
 @app.route('/')
 def index():
     return 'Hello World'
+
+@app.route('/hello1')
+def hello1():
+    responce = make_response('Hello World\n')
+    responce.status_code = 202
+    responce.headers['content-type'] = 'text/octet-stream'
+    return responce
 
 @app.route('/hello', methods = ['GET','POST'])
 def hello():
