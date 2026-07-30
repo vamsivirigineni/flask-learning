@@ -7,7 +7,16 @@
     <link rel="stylesheet" href="css/bootstrap.css" type="text/css">
 </head>
 <body>
-    <p>HI this is the index page...</p>
+
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            <ul>
+                {% for message in messages %}
+                    <li>{{ message }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    {% endwith %}
     {% block content %}{% endblock %}
     <script src="/js/bootstrap.js"></script>
 </body>
